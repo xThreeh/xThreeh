@@ -4,7 +4,7 @@ I work on vulnerability management and Linux infrastructure. I spent years on IT
 security operations for banking services in Chile, and today I run Linux servers
 in production. I am also an independent researcher in mathematics and astronomy, with contributions
 published in [OEIS.ORG](https://oeis.org/search?q=%22Ceballos+Rastello%22).
-**What I work with:** Python, Lean, AI agents (Claude Code, Codex), Linux, Docker, Cloudflare, Bash, PowerShell, GitHub Actions
+I work with Python, Lean, AI agents (Claude Code, Codex), Linux, Docker, Cloudflare, Bash, PowerShell, GitHub Actions
 
 <div><b>Open source</b><br>Merged contributions:</div>
 
