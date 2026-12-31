@@ -6,7 +6,8 @@ in production. I am also an independent researcher in mathematics and astronomy,
 published in [OEIS.ORG](https://oeis.org/search?q=%22Ceballos+Rastello%22).
 I work with Python, Lean, Linux, Docker, Cloudflare, Bash, PowerShell, AWS, AI agents, GitHub Actions
 
-<div><b>Open source</b>Merged contributions:</div>
+<div><b>Open source</b><br>Merged contributions:</div>
+
 - [golang/go #82083](https://github.com/golang/go/pull/82083), method order documented in go/types
 - [react/react-native #58962](https://github.com/react/react-native/pull/58962), dynamic frameworks in the HelloWorld CI job
 - [dotnet/roslyn #85975](https://github.com/dotnet/roslyn/pull/85975), flags enum formatting in TypedConstant
