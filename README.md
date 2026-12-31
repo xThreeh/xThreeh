@@ -1,9 +1,8 @@
 ### Hi, I'm Franco
-
 I work on vulnerability management and Linux infrastructure. I spent years on IT and
 security operations for banking services in Chile, and today I run Linux servers
 in production. I am also an independent researcher in mathematics and astronomy, with contributions
-published in [OEIS.ORG](https://oeis.org/search?q=%22Ceballos+Rastello%22).
+published in [oeis.org](https://oeis.org/search?q=%22Ceballos+Rastello%22).
 I work with Python, Lean, Linux, Docker, Cloudflare, Bash, PowerShell, AWS, AI agents, GitHub Actions
 
 <div><b>Open source</b><br>Merged contributions:</div>
@@ -18,11 +17,12 @@ I work with Python, Lean, Linux, Docker, Cloudflare, Bash, PowerShell, AWS, AI a
 - Documentation fixes in [microsoft/PowerToys](https://github.com/microsoft/PowerToys/pull/51108), [microsoft/fluentui](https://github.com/microsoft/fluentui/pull/36859), [microsoft/WSL](https://github.com/microsoft/WSL/pull/41835) and [microsoft/edge-ai](https://github.com/microsoft/edge-ai/pulls?q=is%3Apr+author%3AxThreeh+is%3Amerged)
 
 **Mathematics**:<br>
+&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[Proof of Wang's 2018 conjecture](https://doi.org/10.5281/zenodo.25727394) on forcibly connected graphical partitions<br>
+&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[A gravitational lens with ten bright images](https://doi.org/10.5281/zenodo.25727416), against the conjecture that eight is the maximum<br>
+&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[The Ban–Linial conjecture fails](https://doi.org/10.5281/zenodo.25727659) in all even degrees and in degrees 4 to 34
 OEIS sequences I authored:<br>
 &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[A400488](https://oeis.org/A400488), Minimum number of convex pentagons determined by n points in the plane, no three on a line<br>
 &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[A402385](https://oeis.org/A402385), Number of connected loop-graphical partitions of 2n<br>
 &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[A403601](https://oeis.org/A403601), Number of forcibly connected graphical partitions of 2n<br>
 New terms or corrections in [A007020](https://oeis.org/A007020), [A248230](https://oeis.org/A248230), [A320921](https://oeis.org/A320921) and [A339656](https://oeis.org/A339656).<br>
-&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[Proof of Wang's 2018 conjecture](https://doi.org/10.5281/zenodo.25727394) on forcibly connected graphical partitions<br>
-&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[A gravitational lens with ten bright images](https://doi.org/10.5281/zenodo.25727416), against the conjecture that eight is the maximum<br>
-&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[The Ban–Linial conjecture fails](https://doi.org/10.5281/zenodo.25727659) in all even degrees and in degrees 4 to 34
+
