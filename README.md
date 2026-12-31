@@ -3,14 +3,13 @@
 I work on vulnerability management and Linux infrastructure. I spent years on IT and
 security operations for banking services in Chile, and today I run Linux servers
 in production. I am also an independent researcher in mathematics and astronomy, with contributions
-published in the OEIS ([oeis.org](https://oeis.org/search?q=%22Ceballos+Rastello%22)).
-
+published in the OEIS ([oeis.org](https://oeis.org/search?q=%22Ceballos+Rastello%22)).<br>
 **What I work with:** Linux, Docker, Nginx, Cloudflare, Pterodactyl, PowerShell, Bash,
 Python, GitHub Actions, Tenable/Nessus
 
 ### Open source
 
-Merged contributions:
+<div>Merged contributions:</div>
 
 - [golang/go #82083](https://github.com/golang/go/pull/82083), method order documented in go/types
 - [react/react-native #58962](https://github.com/react/react-native/pull/58962), dynamic frameworks in the HelloWorld CI job
@@ -23,12 +22,10 @@ Merged contributions:
 
 ### Research
 
-OEIS sequences I authored:
-
-- [A400488](https://oeis.org/A400488), Minimum number of convex pentagons determined by n points in the plane, no three on a line
-- [A402385](https://oeis.org/A402385), Number of connected loop-graphical partitions of 2n
-- [A403601](https://oeis.org/A403601), Number of forcibly connected graphical partitions of 2n
-
+OEIS sequences I authored:<br>
+&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[A400488](https://oeis.org/A400488), Minimum number of convex pentagons determined by n points in the plane, no three on a line<br>
+&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[A402385](https://oeis.org/A402385), Number of connected loop-graphical partitions of 2n<br>
+&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[A403601](https://oeis.org/A403601), Number of forcibly connected graphical partitions of 2n<br>
 New terms or corrections in [A007020](https://oeis.org/A007020), [A248230](https://oeis.org/A248230), [A320921](https://oeis.org/A320921) and [A339656](https://oeis.org/A339656).
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/f-ceballos-rastello/) and [qalith.com](https://qalith.com)
