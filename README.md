@@ -4,12 +4,7 @@ I work on vulnerability management and Linux infrastructure. I spent years on IT
 security operations for banking services in Chile, and today I run Linux servers
 in production. I am also an independent researcher in mathematics and astronomy, with contributions
 published in [OEIS.ORG](https://oeis.org/search?q=%22Ceballos+Rastello%22).<br>
-**What I work with:**<br>
-**Security:** vulnerability and patch management, Tenable, Nessus, IP360, BatchPatch, CVE/CVSS, CrowdSec, Fail2ban, UFW, Lynis<br>
-**Infrastructure:** Linux, Windows Server, Active Directory, Microsoft 365, Docker, Nginx, Pterodactyl, systemd, Citrix<br>
-**Cloud and networking:** Cloudflare (DNS, WAF, Tunnel, Access, R2, Workers), Oracle Cloud, TCP/IP, VLANs<br>
-**Development and automation:** Python, PowerShell, Bash, Node.js, Next.js, PHP, WordPress, n8n, GitHub Actions<br>
-**Databases and monitoring:** PostgreSQL, MariaDB, MySQL, MongoDB, Redis, Uptime Kuma, Sentry
+**What I work with:** Tenable, Nessus, Linux, Windows Server, Active Directory, Docker, Nginx, Cloudflare, PowerShell, Bash, Python, GitHub Actions
 
 <div><b>Open source</b><br>Merged contributions:</div>
 
