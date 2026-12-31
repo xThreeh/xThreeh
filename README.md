@@ -6,8 +6,7 @@ in production. I am also an independent researcher in mathematics and astronomy,
 published in [OEIS.ORG](https://oeis.org/search?q=%22Ceballos+Rastello%22).
 I work with Python, Lean, Linux, Docker, Cloudflare, Bash, PowerShell, AWS, AI agents, GitHub Actions
 
-<div><b>Open source</b><br>Merged contributions:</div>
-
+<div><b>Open source</b>Merged contributions:</div>
 - [golang/go #82083](https://github.com/golang/go/pull/82083), method order documented in go/types
 - [react/react-native #58962](https://github.com/react/react-native/pull/58962), dynamic frameworks in the HelloWorld CI job
 - [dotnet/roslyn #85975](https://github.com/dotnet/roslyn/pull/85975), flags enum formatting in TypedConstant
@@ -26,4 +25,3 @@ New terms or corrections in [A007020](https://oeis.org/A007020), [A248230](https
 &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[Proof of Wang's 2018 conjecture](https://doi.org/10.5281/zenodo.25727394) on forcibly connected graphical partitions<br>
 &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[A gravitational lens with ten bright images](https://doi.org/10.5281/zenodo.25727416), against the conjecture that eight is the maximum<br>
 &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;[The Ban–Linial conjecture fails](https://doi.org/10.5281/zenodo.25727659) in all even degrees and in degrees 4 to 34
-**Contact:** [LinkedIn](https://www.linkedin.com/in/f-ceballos-rastello/) and [qalith.com](https://qalith.com)
