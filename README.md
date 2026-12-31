@@ -5,6 +5,9 @@ security operations for banking services in Chile, and today I run the infrastru
 behind [Qalith](https://qalith.com) with a small team: three Linux VPS with websites,
 a store and game servers.
 
+I am also an independent researcher in mathematics and astronomy, with contributions
+published in the OEIS ([oeis.org](https://oeis.org/search?q=%22Ceballos+Rastello%22)).
+
 **What I work with:** Linux, Docker, Nginx, Cloudflare, Pterodactyl, PowerShell, Bash,
 Python, GitHub Actions, Tenable/Nessus
 
@@ -18,6 +21,16 @@ Merged contributions:
 - [pushingkarmaorg/python-plexapi #1645](https://github.com/pushingkarmaorg/python-plexapi/pull/1645), non-Latin letters in download filenames
 - [Azure/co-op-translator #560](https://github.com/Azure/co-op-translator/pull/560), root-relative links
 - Documentation fixes in microsoft/PowerToys, microsoft/fluentui, microsoft/WSL and microsoft/edge-ai
+
+### Research
+
+OEIS sequences I authored:
+
+- [A400488](https://oeis.org/A400488), convex pentagons among n points
+- [A402385](https://oeis.org/A402385), connected loop-graphical partitions
+- [A403601](https://oeis.org/A403601), forcibly connected graphical partitions
+
+New terms or corrections in [A007020](https://oeis.org/A007020), [A248230](https://oeis.org/A248230), [A320921](https://oeis.org/A320921) and [A339656](https://oeis.org/A339656).
 
 ### Contact
 
